@@ -6,7 +6,7 @@ import qrcode
 link=input("Link ou texto para QrCode:")
 
 #Criando o qrcode
-qr = code.QrCode(
+qr = qrcode.QRCode(
 version=1, #tamanho do qrcode
 error_correction=qrcode.constants.ERROR_CORRECT_L,
 box_size=10, #tamanho de cada quadrado
@@ -23,4 +23,4 @@ img = qr.make_image(fill_collor="black", back_color="White")
 #salvar o arquivo
 img.save("qrcode.png")
 
-print("QR Code gerado; 'qrcode.png'")
+print("✅ QR Code gerado com sucesso! Arquivo salvo como 'qrcode.png'")
